@@ -8,6 +8,13 @@
     "size": 14781492,
     "clips": 2657,
     "unique": 2288
+   },
+   "kore": {
+    "url": "taallam-en-kore.zip",
+    "sha256": "52f5c4410207ebbaad43dd391be36aedeaa51fe0fccfc757c9cc1a254a2f46f3",
+    "size": 16175428,
+    "clips": 2657,
+    "unique": 2288
    }
   }
  }
