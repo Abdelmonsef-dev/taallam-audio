@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "packs": {
+  "en": {
+   "achird": {
+    "url": "taallam-en-achird.zip",
+    "sha256": "d3adafda2b963609069531437639d5d2d0f49c6b03d3105f711482c8b1291536",
+    "size": 14781492,
+    "clips": 2657,
+    "unique": 2288
+   }
+  }
+ }
+}
