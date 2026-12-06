@@ -15,6 +15,62 @@
     "size": 16175428,
     "clips": 2657,
     "unique": 2288
+   },
+   "joe": {
+    "url": "taallam-en-joe.zip",
+    "sha256": "fd3f87088673bddbf35a5df85056444d238f557c3a0b84c6de8e3cb00b333c3b",
+    "size": 11799318,
+    "clips": 2657,
+    "unique": 2334,
+    "files": 2334
+   },
+   "kathleen": {
+    "url": "taallam-en-kathleen.zip",
+    "sha256": "a4675f17ad3a9abd67298ee21bef0010c40435a8009cad611cfbe9033d38c89d",
+    "size": 11244852,
+    "clips": 2657,
+    "unique": 2334,
+    "files": 2334
+   }
+  },
+  "de": {
+   "kerstin": {
+    "url": "taallam-de-kerstin.zip",
+    "sha256": "98712919488b6c9f46fed68112b5608370d3cc26faf86a7b0a3c51058163abfa",
+    "size": 10727959,
+    "clips": 2245,
+    "unique": 2092,
+    "files": 2092
+   }
+  },
+  "fr": {
+   "siwis": {
+    "url": "taallam-fr-siwis.zip",
+    "sha256": "4cd7c2df4b3958274fe838942f0cccb5c5bc2cd7739cd14b5d64f114abdda46f",
+    "size": 8633433,
+    "clips": 2101,
+    "unique": 1906,
+    "files": 1906
+   }
+  },
+  "it": {
+   "sara": {
+    "url": "taallam-it-sara.zip",
+    "sha256": "08872710e0a99e8c0a16595c7388e286a818b698d267ec046e674cea896cf007",
+    "size": 9904930,
+    "clips": 2242,
+    "unique": 2055,
+    "files": 2055
+   }
+  },
+  "ru": {
+   "oksana": {
+    "url": "taallam-ru-oksana.zip",
+    "sha256": "d8775310fb5bf1d60db581f1c4e9c1301cb7c293b34d59ef5d155d693682587d",
+    "size": 11378500,
+    "clips": 2146,
+    "unique": 2012,
+    "files": 2012
    }
   }
  }
