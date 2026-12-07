@@ -41,6 +41,14 @@
     "clips": 2245,
     "unique": 2092,
     "files": 2092
+   },
+   "thorsten": {
+    "url": "taallam-de-thorsten.zip",
+    "sha256": "cbdbb98291e5faee2ef75e13d59d4e80ff28595a66472df41ad33d37e3c490e5",
+    "size": 8327465,
+    "clips": 2245,
+    "unique": 2092,
+    "files": 2092
    }
   },
   "fr": {
@@ -48,6 +56,14 @@
     "url": "taallam-fr-siwis.zip",
     "sha256": "4cd7c2df4b3958274fe838942f0cccb5c5bc2cd7739cd14b5d64f114abdda46f",
     "size": 8633433,
+    "clips": 2101,
+    "unique": 1906,
+    "files": 1906
+   },
+   "jean": {
+    "url": "taallam-fr-jean.zip",
+    "sha256": "2eef16d67b8d8248f9a3bb3370185a3df71fd2e5ee1e2f9a3c62f4b49c8f49dd",
+    "size": 10451047,
     "clips": 2101,
     "unique": 1906,
     "files": 1906
@@ -68,6 +84,14 @@
     "url": "taallam-ru-oksana.zip",
     "sha256": "bdfc2571149c14a78bf1ca549177c3238f981a367aa7fa1c32341e6800ff43dd",
     "size": 11805135,
+    "clips": 2386,
+    "unique": 2052,
+    "files": 2052
+   },
+   "dmitriy": {
+    "url": "taallam-ru-dmitriy.zip",
+    "sha256": "dbb1c797375cc73863a3361ae5bcf28a34118738eb01ae4d8ee10bb47e9eede7",
+    "size": 11711408,
     "clips": 2386,
     "unique": 2052,
     "files": 2052
