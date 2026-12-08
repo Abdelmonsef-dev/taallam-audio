@@ -18,19 +18,19 @@
    },
    "joe": {
     "url": "taallam-en-joe.zip",
-    "sha256": "fd3f87088673bddbf35a5df85056444d238f557c3a0b84c6de8e3cb00b333c3b",
-    "size": 11799318,
-    "clips": 2657,
-    "unique": 2334,
-    "files": 2334
+    "sha256": "b405e637a9940e46936d5eb08f29bfe2c6ced8f8ea62912202689692d2a8a2eb",
+    "size": 12390262,
+    "clips": 2716,
+    "unique": 2393,
+    "files": 2393
    },
    "kathleen": {
     "url": "taallam-en-kathleen.zip",
-    "sha256": "a4675f17ad3a9abd67298ee21bef0010c40435a8009cad611cfbe9033d38c89d",
-    "size": 11244852,
-    "clips": 2657,
-    "unique": 2334,
-    "files": 2334
+    "sha256": "3547d01f165057c26bcad68990061d06eb6ede9459976e1a2aaaf31333a31989",
+    "size": 11799721,
+    "clips": 2716,
+    "unique": 2393,
+    "files": 2393
    }
   },
   "de": {
