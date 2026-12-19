@@ -35,14 +35,14 @@
    "libritts": {
     "url": "taallam-en-man.zip.part1",
     "parts": [
-     {"url": "taallam-en-man.zip.part1", "size": 17703884, "sha256": "bbef0179b2ca1731e63946ec646f1f4175bf40501aec0c604a03684264501425"},
-     {"url": "taallam-en-man.zip.part2", "size": 17703884, "sha256": "37538bef24b532ce82b5a56e96eb9078cff5245f67f930e87707194cf7177d6e"},
-     {"url": "taallam-en-man.zip.part3", "size": 17703883, "sha256": "301c9eac66e06d5dd115d659601f0fbf1cb3c2a716a93d1bfda6e3e3bf75061b"}
+     {"url": "taallam-en-man.zip.part1", "size": 17706182, "sha256": "44d8693cea5f0c70f1553ddd28b65fe8f0e5e2e599322262c0f4c69e000f5ee0"},
+     {"url": "taallam-en-man.zip.part2", "size": 17706182, "sha256": "1b71f0da22b983f06f81158271da3383777783aec59256b4347997a56d12a521"},
+     {"url": "taallam-en-man.zip.part3", "size": 17706182, "sha256": "b3207309e3bf78e8545e02eb004c12a400fc6fe9f7dbd42ec9266562b6a853d1"}
     ],
-    "sha256": "f47f8b131e9dbbf4174484e14813a9f43e1aa882569616672734243803cea783",
-    "size": 53111651,
-    "clips": 10501,
-    "unique": 10124
+    "sha256": "0ab43f1404502c4c84165982e1c407fc49d98e98d0272959814f3bb0d6cd297e",
+    "size": 53118546,
+    "clips": 10506,
+    "unique": 10129
    }
   },
   "de": {
